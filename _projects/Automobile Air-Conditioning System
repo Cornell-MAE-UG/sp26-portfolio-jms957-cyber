@@ -1,5 +1,11 @@
 ---
 layout: project
 title: Automobile Air-Conditioning System
-description: This pages documents a group to dissect a fluid machine, specifically a weed wacker, for a fluid mechanics class.
+image: /assets/images/Thermo_partAB.png
+image: /assets/images/thermoC.png
+image: /assets/images/thermoD.png
+image: /assets/images/thermofinal.png
+
+description: This page will summarize the process to convert a R-134a Baseline to R-1234yf
 ---
+

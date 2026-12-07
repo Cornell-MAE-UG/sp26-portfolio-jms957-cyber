@@ -6,4 +6,10 @@ technologies: [Sketching]
 description: Homework assignment for MAE3230
 ---
 
-<video controls src="20261207-2044-09.8185949.mp4" title="Title"></video>
+<div style="margin: 15px 0;">
+  <iframe width="100%" height="480"
+    src="https://www.youtube.com/embed/hmDie4D2hu8"
+    style="max-width:854px; aspect-ratio:16/9; height:auto; border-radius:8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"
+    allowfullscreen>
+  </iframe>
+</div>

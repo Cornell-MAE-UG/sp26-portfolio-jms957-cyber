@@ -183,6 +183,17 @@ footer {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+.project-content {
+  clear: both;
+}
+
+.project-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
 .back-arrow {
   display: inline-block;
   font-size: 1.1em;

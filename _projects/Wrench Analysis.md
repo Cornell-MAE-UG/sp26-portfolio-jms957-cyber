@@ -76,6 +76,8 @@ Confirmed to be recyclable.
 
 17-4PH does not need additional coatings or treatments to help with corrosion, so it already is pretty resistant. Additionally, the material is rather soft so it is able to be easily machined once treatment is finalized. 
 
+The new design meets all SF requirements and constraints. 
+
 **Design Reflection:**
 
 1. What other environmental, economic, safety or aesthetic factors would you consider in

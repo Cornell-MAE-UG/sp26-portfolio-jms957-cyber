@@ -44,6 +44,7 @@ v = 0.27
 
 ![17-4 PH steel impact and fracture properties]({{ '/assets/images/propertiesv5.png' | relative_url }})
 
+Boundary:
 ![Fixed support boundary condition]({{ '/assets/images/fixedsupport.png' | relative_url }})
 Figure above: Fixed support boundary
 ![Applied force boundary condition]({{ '/assets/images/forceapplied.png' | relative_url }})

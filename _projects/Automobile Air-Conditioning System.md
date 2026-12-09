@@ -7,7 +7,7 @@ imagealt: Thermodynamic analysis, sections A and B
 description: This page will summarize the process to convert a R-134a Baseline to R-1234yf
 ---
 
-## Conversion analysis
+
 
 ![Thermodynamic analysis, section C]({{ '/assets/images/thermoC.png' | relative_url }})
 

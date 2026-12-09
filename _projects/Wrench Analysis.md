@@ -34,9 +34,9 @@ Additionally, the hand calculations found max stress of 35.56 ksi, whereas the F
 Material Used:
 
 A form of stainless steel, I wanted to remain close to the typical wrench material and decided to go with 17-4HP Stainless Steel. This material is often known for its high strength, hardness, and fracture toughness, and is a common industrial material. Additionally, it is relatively cheap and recyclable.
-Some of its relevant properties include:
 
-![17-4 PH steel strength and hardness properties]({{ '/assets/images/propertiesv1.png' | relative_url }})
+Some of its relevant properties include:
+v = 0.27
 
 ![17-4 PH steel price and physical properties]({{ '/assets/images/propertiesv2.png' | relative_url }})
 

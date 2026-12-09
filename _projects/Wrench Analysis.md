@@ -22,3 +22,10 @@ Additionally, the hand calculations found max stress of 35.56 ksi, whereas the F
 
 Adjusted Design:
 
+
+![Baseline wrench design]({{ '/assets/images/closeupdated.png' | relative_url }})
+
+![Wrench analysis photo 1]({{ '/assets/images/fullupdated.png' | relative_url }})
+
+![Wrench analysis photo 2]({{ '/assets/images/updateddimensions.png' | relative_url }})
+

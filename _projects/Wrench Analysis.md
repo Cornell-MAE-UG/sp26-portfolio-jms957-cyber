@@ -22,6 +22,7 @@ Additionally, the hand calculations found max stress of 35.56 ksi, whereas the F
 
 **Adjusted Design:**
 
+The biggest design change turned out to be the length of the wrench and the switch to 17-4PH stainless steel to help with the failed crack growth criteria and increase the deflection. Additionally, this material came out to be cheaper than the baseline design.
 
 ![Baseline wrench design]({{ '/assets/images/closeupdated.png' | relative_url }})
 

@@ -3,7 +3,6 @@ layout: project
 title: MAE3270 Wrench Analysis
 description: Redesign of a wrench
 technologies: [Fusion360, ANSYS FEM]
-imagealt: Baseline wrench design
 ---
 
 **The Baseline Design:**

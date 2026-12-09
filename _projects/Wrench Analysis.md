@@ -44,8 +44,18 @@ v = 0.27
 
 ![17-4 PH steel impact and fracture properties]({{ '/assets/images/propertiesv5.png' | relative_url }})
 
-Boundary:
+Loads and Boundary Conditions (yellow and red coloring on prior photos above):
+
 ![Fixed support boundary condition]({{ '/assets/images/fixedsupport.png' | relative_url }})
 Figure above: Fixed support boundary
 ![Applied force boundary condition]({{ '/assets/images/forceapplied.png' | relative_url }})
 Figure above: Face of applied force
+
+Maximum Normal Stress:
+
+First photo includes close up of 0.005in mesh, and second photo was normal stress from the analysis with 0.05 mesh size. 
+
+![Maximum normal stress close-up with 0.005-inch mesh]({{ '/assets/images/maxnormal.png' | relative_url }})
+
+![Normal stress analysis with 0.05-inch mesh]({{ '/assets/images/normalstress.png' | relative_url }})
+

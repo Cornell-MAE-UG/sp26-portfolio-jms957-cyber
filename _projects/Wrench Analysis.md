@@ -6,7 +6,7 @@ technologies: [Fusion360, ANSYS FEM]
 imagealt: Baseline wrench design
 ---
 
-The Baseline Design:
+**The Baseline Design:**
 
 ![Baseline wrench design]({{ '/assets/images/matlabBASELINE.png' | relative_url }})
 
@@ -21,7 +21,7 @@ As seen above, hand calculations found a max deformation of 0.421inches. The FEM
 
 Additionally, the hand calculations found max stress of 35.56 ksi, whereas the FEM analysis found 76.157 ksi, which is a lot higher. This is since the max stress came from a stress concentration at the connection between the notch and the handle. Elsewhere, the stress is much lower, far closer to 35.56ksi than 76.157ksi. 
 
-Adjusted Design:
+**Adjusted Design:**
 
 
 ![Baseline wrench design]({{ '/assets/images/closeupdated.png' | relative_url }})
@@ -31,6 +31,20 @@ Adjusted Design:
 ![Wrench analysis photo 2]({{ '/assets/images/updateddimensions.png' | relative_url }})
 
 
-![Fixed support boundary condition]({{ '/assets/images/fixedsupport.png' | relative_url }})
+Material Used:
 
+A form of stainless steel, I wanted to remain close to the typical wrench material and decided to go with 17-4HP Stainless Steel. This material is often known for its high strength, hardness, and fracture toughness, and is a common industrial material. Additionally, it is relatively cheap and recyclable.
+Some of its relevant properties include:
+
+![17-4 PH steel strength and hardness properties]({{ '/assets/images/propertiesv1.png' | relative_url }})
+
+![17-4 PH steel price and physical properties]({{ '/assets/images/propertiesv2.png' | relative_url }})
+
+![17-4 PH steel mechanical properties]({{ '/assets/images/propertiesv4.png' | relative_url }})
+
+![17-4 PH steel impact and fracture properties]({{ '/assets/images/propertiesv5.png' | relative_url }})
+
+![Fixed support boundary condition]({{ '/assets/images/fixedsupport.png' | relative_url }})
+Figure above: Fixed support boundary
 ![Applied force boundary condition]({{ '/assets/images/forceapplied.png' | relative_url }})
+Figure above: Face of applied force

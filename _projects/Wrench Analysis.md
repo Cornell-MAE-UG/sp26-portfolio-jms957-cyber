@@ -59,3 +59,11 @@ First photo includes close up of 0.005in mesh, and second photo was normal stres
 
 ![Normal stress analysis with 0.05-inch mesh]({{ '/assets/images/normalstress.png' | relative_url }})
 
+FEM Results:
+
+Max deformation was 1.0548in. This aligns closely with the hand calculation value of 1.049
+
+![FEM maximum deformation results]({{ '/assets/images/updateddeformation.png' | relative_url }})
+
+![FEM maximum principal stress results]({{ '/assets/images/updatedstress.png' | relative_url }})
+

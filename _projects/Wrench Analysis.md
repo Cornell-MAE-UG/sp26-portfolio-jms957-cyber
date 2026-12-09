@@ -14,6 +14,7 @@ The Baseline Design:
 
 ![Wrench analysis photo 2]({{ '/assets/images/baselinedeformation.png' | relative_url }})
 
+
 Questions:
 
 As seen above, hand calculations found a max deformation of 0.421inches. The FEM analysis came to 0.4282in. These values are pretty close, off by 0.001in. 
@@ -29,3 +30,7 @@ Adjusted Design:
 
 ![Wrench analysis photo 2]({{ '/assets/images/updateddimensions.png' | relative_url }})
 
+
+![Fixed support boundary condition]({{ '/assets/images/fixedsupport.png' | relative_url }})
+
+![Applied force boundary condition]({{ '/assets/images/forceapplied.png' | relative_url }})

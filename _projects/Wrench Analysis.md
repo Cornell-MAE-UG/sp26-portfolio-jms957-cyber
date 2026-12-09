@@ -67,3 +67,10 @@ Max deformation was 1.0548in. This aligns closely with the hand calculation valu
 
 ![FEM maximum principal stress results]({{ '/assets/images/updatedstress.png' | relative_url }})
 
+**Additional parameters:**
+Weight: 1.02735lb
+Cost: $3.39
+Confirmed to be recyclable.
+
+17-4PH does not need additional coatings or treatments to help with corrosion, so it already is pretty resistant. Additionally, the material is rather soft so it is able to be easily machined once treatment is finalized. 
+

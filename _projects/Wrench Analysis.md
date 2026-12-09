@@ -13,6 +13,7 @@ technologies: [Fusion360, ANSYS FEM]
 
 ![Wrench analysis photo 2]({{ '/assets/images/baselinedeformation.png' | relative_url }})
 
+Assumptions / methods for hand calculations: The wrench was seen as a cantilever beam model, with uniform crossection. The hook is fully clamped. The material is linear elastic and isotropic. 
 
 Questions:
 

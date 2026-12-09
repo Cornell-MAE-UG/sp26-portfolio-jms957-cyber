@@ -30,6 +30,7 @@ Additionally, the hand calculations found max stress of 35.56 ksi, whereas the F
 
 ![Wrench analysis photo 2]({{ '/assets/images/updateddimensions.png' | relative_url }})
 
+![Wrench analysis photo 2]({{ '/assets/images/bothhandcalcs.png' | relative_url }})
 
 Material Used:
 
